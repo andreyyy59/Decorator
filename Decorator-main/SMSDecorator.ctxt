@@ -1,0 +1,7 @@
+#BlueJ class context
+comment0.target=SMSDecorator
+comment1.params=notifier\ phone
+comment1.target=SMSDecorator(Notifier,\ java.lang.String)
+comment2.params=message
+comment2.target=void\ send(java.lang.String)
+numComments=3

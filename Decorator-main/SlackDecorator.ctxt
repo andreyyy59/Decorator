@@ -1,0 +1,7 @@
+#BlueJ class context
+comment0.target=SlackDecorator
+comment1.params=notifier\ user
+comment1.target=SlackDecorator(Notifier,\ java.lang.String)
+comment2.params=message
+comment2.target=void\ send(java.lang.String)
+numComments=3
